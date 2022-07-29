@@ -1,5 +1,3 @@
-# Scribe-iOS at Wikimania Hackathon 2022
-
 Scribe will be participating at the [Wikimania Hackathon 2022](https://wikimania.wikimedia.org/wiki/Hackathon).	
 
 ## Preparation:	
