@@ -46,7 +46,7 @@ There are many ways to take part in the event. Think about what project you migh
 </p>	
 </details>	
 
-- [ ] Participants should read the above summary
+- [ ] Participants should read the above summary and complete the included tasks
 - [ ] Discussing which issues will be worked on and adding them below
 - [ ] Coordinating when contributors can be present and what they want to work on	
 - [ ] Checkin call for collaborators	
