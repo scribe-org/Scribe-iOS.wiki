@@ -32,12 +32,19 @@ Finally, there will be a final showcase to share the projects worked on during t
 There are many ways to take part in the event. Think about what project you might want to work on (see examples from past Hackathons [6]), add your idea to Phabricator [7], and consider presenting at the pre-Hacking showcase. Host a session by adding information to the schedule [5]. Check out information for newcomers [8]. And don’t forget to register [2]!
 
 [1] https://wikimania.wikimedia.org/wiki/Hackathon
+
 [2] https://pheedloop.com/register/wikimania2022/attendee/
+
 [3] https://wikimania.wikimedia.org/wiki/Hackathon/Participants
+
 [4] https://diff.wikimedia.org/2022/07/20/the-platform-powering-wikimania-2022/
+
 [5] https://wikimania.wikimedia.org/wiki/Hackathon/Schedule
+
 [6] https://www.mediawiki.org/wiki/Wikimedia_Hackathon_2022/Showcase
+
 [7] https://phabricator.wikimedia.org/project/board/6030/
+
 [8] https://wikimania.wikimedia.org/wiki/Hackathon/Newcomers 
 
 </p>
