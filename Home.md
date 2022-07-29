@@ -2,9 +2,7 @@
 
 Scribe will be participating at the [Wikimania Hackathon 2022](https://wikimania.wikimedia.org/wiki/Hackathon).	
 
-## Preparation:
-
-- [ ] Participants should read the below summary	
+## Preparation:	
 
 <details><summary><strong>Hackathon information</strong></summary>	
 <p>	
@@ -50,6 +48,7 @@ There are many ways to take part in the event. Think about what project you migh
 </p>	
 </details>	
 
+- [ ] Participants should read the above summary
 - [ ] Discussing which issues will be worked on	
 - [ ] Coordinating when contributors can be present	
 - [ ] Checkin call for collaborators	
