@@ -49,8 +49,8 @@ There are many ways to take part in the event. Think about what project you migh
 </details>	
 
 - [ ] Participants should read the above summary
-- [ ] Discussing which issues will be worked on	
-- [ ] Coordinating when contributors can be present	
+- [ ] Discussing which issues will be worked on and adding them below
+- [ ] Coordinating when contributors can be present and what they want to work on	
 - [ ] Checkin call for collaborators	
 
 ## List of issues to be worked on:	
@@ -61,6 +61,6 @@ There are many ways to take part in the event. Think about what project you migh
 
 1. 	
 
-## Lessons moving forward:	
+## Reflections and lessons:	
 
 1.
