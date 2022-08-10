@@ -47,7 +47,7 @@ There are many ways to take part in the event. Think about what project you migh
 </details>	
 
 - [x] Participants should read the above summary and complete the included tasks
-    - [ ] Andrew needs to sign up for a session (preferably on Saturday)
+    - [x] Andrew needs to sign up for a session (preferably on Saturday)
     - [ ] Andrew needs to say which sessions of Wikimania he'll attend
 - [x] Discussing which issues will be worked on and adding them below
 - [x] Coordinating when contributors can be present and what they want to work on
@@ -66,3 +66,8 @@ There are many ways to take part in the event. Think about what project you migh
 ## Reflections and lessons:	
 
 1.
+
+## Next steps:	
+
+1. Andrew should reach out to Daniel Saidi to see if he wants to do a call now that auto-suggest is partially done :)
+
