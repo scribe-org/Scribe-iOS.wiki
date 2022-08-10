@@ -48,6 +48,7 @@ There are many ways to take part in the event. Think about what project you migh
 
 - [x] Participants should read the above summary and complete the included tasks
     - [ ] Andrew needs to sign up for a session (preferably on Saturday)
+    - [ ] Andrew needs to say which sessions of Wikimania he'll attend
 - [x] Discussing which issues will be worked on and adding them below
 - [x] Coordinating when contributors can be present and what they want to work on
     - Andrew will work on the `.xib`, and both will collaborate on the rest	
