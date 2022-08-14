@@ -61,13 +61,20 @@ There are many ways to take part in the event. Think about what project you migh
 
 ## Results of the hackathon:	
 
-1. 	
+1. Finished [#188](https://github.com/scribe-org/Scribe-iOS/issues/188) except for a few bug fixes minor adjustments
+2. Defined the need for [#194](https://github.com/scribe-org/Scribe-iOS/issues/194) to release autocomplete as the user would expect suggestions
+3. Defined a need for [#190](https://github.com/scribe-org/Scribe-iOS/issues/190) and finished it
+4. We didn't have time for other minor iOS issues or organizing the Android codes (will be done later)
 
 ## Reflections and lessons:	
 
-1.
+1. Paircoding worked really well when needed!
+2. Presentations were well received :)
+3. Calls to discuss major work and enter in tasks were very helpful to get everyone on the same page
 
 ## Next steps:	
 
 1. Andrew should reach out to Daniel Saidi to see if he wants to do a call now that auto-suggest is partially done :)
-
+2. Finishing [#188](https://github.com/scribe-org/Scribe-iOS/issues/188)
+3. Starting work on [#194](https://github.com/scribe-org/Scribe-iOS/issues/194)
+4. Coloration of auto-words in [#164](https://github.com/scribe-org/Scribe-iOS/issues/164)
