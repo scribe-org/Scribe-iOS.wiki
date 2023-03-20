@@ -11,7 +11,7 @@ Tasks to be done:
 - [x] A project proposal needs to be written on Phabricator
     - See [Phabricator T328342](https://phabricator.wikimedia.org/T328342)
 - [x] Define mentor team
-    - @andrewtavis
+    - @andrewtavis with support from @wkyoshida
 - [x] A space for communication needs to be set up
     - The [community Scribe Matrix space](https://matrix.to/#/#scribe_community:matrix.org) has been made
 - [ ] Check communications during the application period
