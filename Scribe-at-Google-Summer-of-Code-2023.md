@@ -4,6 +4,7 @@ Helpful links:
 
 - [Mediawiki information - GSOC](https://www.mediawiki.org/wiki/Google_Summer_of_Code)
 - [Mediawiki information - GSOC 2023](https://www.mediawiki.org/wiki/Google_Summer_of_Code/2023)
+- [GSoC Org Admin Tips](https://developers.google.com/open-source/gsoc/help/oa-tips)
 
 Tasks to be done:
 
