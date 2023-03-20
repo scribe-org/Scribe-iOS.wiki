@@ -25,8 +25,9 @@ Tasks to be done:
     - Answering questions they have
 - [ ] March 20th - April 4th: review proposals on Phabricator and give feedback
 - [ ] April 4th - 26th: candidate selection process
+- [ ] May 4th - 28th: Community Bonding Period
 
-### During Program
+### During Program (May 29th - Aug 28th)
 
 - [ ] Set up project goals with mentee
     - MVP
@@ -35,8 +36,9 @@ Tasks to be done:
 - [ ] Set up work schedule with mentee
     - Put checkins on this page to be marked off and documented
     - Bi-weekly reports to tasks and Zulip
+- [ ] July 10th - 14th: first evaluation period
 - [ ] Documentation of work to be done after the program
-- [ ] Submit project evaluations to organization admins (November 13th, 2023)
+- [ ] Submit project evaluations to organization admins (Aug 28th - Sept 4th)
 
 ### After Program
 
