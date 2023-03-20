@@ -22,7 +22,7 @@ Tasks to be done:
     - Video calls
     - Emails
     - Checking questions they have
-- [ ] Review proposals on Phabricator and give feedback
+- [ ] March 20th - April 4th: review proposals on Phabricator and give feedback
 - [ ] Candidate selection
 
 ### During Program
