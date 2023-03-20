@@ -24,7 +24,7 @@ Tasks to be done:
     - Emails
     - Answering questions they have
 - [ ] March 20th - April 4th: review proposals on Phabricator and give feedback
-- [ ] April 4th - 26th: candidate selection process
+- [ ] April 4th - 26th: candidate selection process (April 27th - May 2nd on Google's end)
 - [ ] May 4th - 28th: Community Bonding Period
 
 ### During Program (May 29th - Aug 28th)
