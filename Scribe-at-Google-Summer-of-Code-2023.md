@@ -1,4 +1,4 @@
-## Information and tasks related to Scribe's participation in [Google Summer of Code 2023](https://summerofcode.withgoogle.com/programs/2023)
+### Information and tasks related to Scribe's participation in [Google Summer of Code 2023](https://summerofcode.withgoogle.com/programs/2023)
 
 Helpful links:
 - [Mediawiki information - GSOC](https://www.mediawiki.org/wiki/Google_Summer_of_Code)
