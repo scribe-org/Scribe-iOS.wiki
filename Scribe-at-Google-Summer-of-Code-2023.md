@@ -17,4 +17,4 @@ Tasks to be done:
     - Checking questions they have
 - [ ] Candidate selection
 - [ ] Set up work schedule with internship participant
-    - Document checkins on this page
+    - Put checkins on this page to be checked off and documented
