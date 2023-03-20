@@ -17,6 +17,11 @@ Tasks to be done:
     - Video calls
     - Emails
     - Checking questions they have
+- [ ] Review proposals on Phabricator and give feedback
 - [ ] Candidate selection
+- [ ] Set up project goals with internship participant
+    - MVP
+    - Mid term goals
+    - Late stage goals
 - [ ] Set up work schedule with internship participant
     - Put checkins on this page to be checked off and documented
