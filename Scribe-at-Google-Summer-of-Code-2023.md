@@ -7,6 +7,8 @@ Helpful links:
 
 Tasks to be done:
 
+### Before Program
+
 - [x] Communication with coordinators prior to application
 - [x] A project proposal needs to be written on Phabricator
     - See [Phabricator T328342](https://phabricator.wikimedia.org/T328342)
@@ -22,6 +24,9 @@ Tasks to be done:
     - Checking questions they have
 - [ ] Review proposals on Phabricator and give feedback
 - [ ] Candidate selection
+
+### During Program
+
 - [ ] Set up project goals with internship participant
     - MVP
     - Mid term goals
