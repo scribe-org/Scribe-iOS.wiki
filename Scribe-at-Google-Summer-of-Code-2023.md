@@ -24,7 +24,7 @@ Tasks to be done:
     - Emails
     - Answering questions they have
 - [ ] March 20th - April 4th: review proposals on Phabricator and give feedback
-- [ ] Candidate selection
+- [ ] April 4th - 26th: candidate selection process
 
 ### During Program
 
