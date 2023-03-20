@@ -10,6 +10,8 @@ Tasks to be done:
 - [x] Communication with coordinators prior to application
 - [x] A project proposal needs to be written on Phabricator
     - See [Phabricator T328342](https://phabricator.wikimedia.org/T328342)
+- [x] A space for communication needs to be set up
+    - The [community Scribe Matrix space](https://matrix.to/#/#scribe_community:matrix.org) has been setup
 - [ ] Check communications before the application period
 - [ ] Communication with potential candidates
     - Video calls
