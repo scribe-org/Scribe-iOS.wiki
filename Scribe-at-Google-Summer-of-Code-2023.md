@@ -21,7 +21,7 @@ Tasks to be done:
 - [ ] Communication with potential candidates
     - Video calls
     - Emails
-    - Checking questions they have
+    - Answering questions they have
 - [ ] March 20th - April 4th: review proposals on Phabricator and give feedback
 - [ ] Candidate selection
 
