@@ -7,8 +7,8 @@ Helpful links:
 
 Tasks to be done:
 
-- [ ] Communication with coordinators prior to application
-- [ ] A project proposal needs to be written on Phabricator
+- [x] Communication with coordinators prior to application
+- [x] A project proposal needs to be written on Phabricator
     - See [issue](https://phabricator.wikimedia.org/T328342)
 - [ ] Check communications before the application period
 - [ ] Communication with potential candidates
