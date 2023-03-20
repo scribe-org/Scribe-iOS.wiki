@@ -1,8 +1,11 @@
 ### Information and tasks related to Scribe's participation in [Google Summer of Code 2023](https://summerofcode.withgoogle.com/programs/2023)
 
 Helpful links:
+
 - [Mediawiki information - GSOC](https://www.mediawiki.org/wiki/Google_Summer_of_Code)
 - [Mediawiki information - GSOC 2023](https://www.mediawiki.org/wiki/Google_Summer_of_Code/2023)
+
+Tasks to be done:
 
 - [ ] Communication with coordinators prior to application
 - [ ] A project proposal needs to be written on Phabricator
