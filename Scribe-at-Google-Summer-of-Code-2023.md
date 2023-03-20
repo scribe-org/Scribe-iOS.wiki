@@ -12,7 +12,8 @@ Tasks to be done:
     - See [Phabricator T328342](https://phabricator.wikimedia.org/T328342)
 - [x] A space for communication needs to be set up
     - The [community Scribe Matrix space](https://matrix.to/#/#scribe_community:matrix.org) has been made
-- [ ] Check communications before the application period
+- [ ] Check communications during the application period
+    - https://wikimedia.zulipchat.com/
 - [ ] Communication with potential candidates
     - Video calls
     - Emails
@@ -24,4 +25,5 @@ Tasks to be done:
     - Mid term goals
     - Late stage goals
 - [ ] Set up work schedule with internship participant
-    - Put checkins on this page to be checked off and documented
+    - Put checkins on this page to be marked off and documented
+    - Bi-weekly reports to tasks and Zulip
