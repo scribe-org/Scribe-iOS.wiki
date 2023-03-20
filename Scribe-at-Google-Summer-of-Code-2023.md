@@ -36,3 +36,9 @@ Tasks to be done:
     - Bi-weekly reports to tasks and Zulip
 - [ ] Documentation of work to be done after the program
 - [ ] Submit project evaluations to organization admins
+
+### After Program
+
+- [ ] Share project results with mailing lists, social media, etc
+- [ ] Share lessons learned and ideas for improving outreach program
+    - A call for new mentors at the start would have helped
