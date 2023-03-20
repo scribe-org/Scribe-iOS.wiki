@@ -27,11 +27,11 @@ Tasks to be done:
 
 ### During Program
 
-- [ ] Set up project goals with internship participant
+- [ ] Set up project goals with mentee
     - MVP
     - Mid term goals
     - Late stage goals
-- [ ] Set up work schedule with internship participant
+- [ ] Set up work schedule with mentee
     - Put checkins on this page to be marked off and documented
     - Bi-weekly reports to tasks and Zulip
 - [ ] Documentation of work to be done after the program
@@ -42,3 +42,4 @@ Tasks to be done:
 - [ ] Share project results with mailing lists, social media, etc
 - [ ] Share lessons learned and ideas for improving outreach program
     - A call for new mentors at the start would have helped
+- [ ] Plan next steps for participation with mentee
