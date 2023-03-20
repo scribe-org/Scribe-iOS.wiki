@@ -18,7 +18,7 @@ Tasks to be done:
     - The [community Scribe Matrix space](https://matrix.to/#/#scribe_community:matrix.org) has been made
 - [ ] Check communications during the application period
     - https://wikimedia.zulipchat.com/
-- [ ] Communication with potential candidates
+- [ ] From February 22nd: communication with potential candidates
     - Video calls
     - Emails
     - Answering questions they have
