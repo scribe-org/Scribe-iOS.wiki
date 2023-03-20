@@ -35,7 +35,7 @@ Tasks to be done:
     - Put checkins on this page to be marked off and documented
     - Bi-weekly reports to tasks and Zulip
 - [ ] Documentation of work to be done after the program
-- [ ] Submit project evaluations to organization admins
+- [ ] Submit project evaluations to organization admins (November 13th, 2023)
 
 ### After Program
 
