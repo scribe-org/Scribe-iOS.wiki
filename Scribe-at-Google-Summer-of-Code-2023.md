@@ -44,5 +44,6 @@ Tasks to be done:
 
 - [ ] Share project results with mailing lists, social media, etc
 - [ ] Share lessons learned and ideas for improving outreach program
-    - A call for new mentors at the start would have helped
+    - A call for new mentors at the start
+    - A checklist with important dates
 - [ ] Plan next steps for participation with mentee
