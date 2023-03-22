@@ -40,6 +40,7 @@ Tasks to be done:
     - Bi-weekly reports to tasks and Zulip
 - [ ] July 10th - 14th: first evaluation period
 - [ ] Documentation of work to be done after the program
+- [ ] Adding articles and media on Scribe to the articles and presentations on Scribe
 - [ ] Submit project evaluations to organization admins (Aug 28th - Sept 4th)
 
 ### After Program
