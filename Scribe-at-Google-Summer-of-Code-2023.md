@@ -19,25 +19,23 @@ Tasks to be done:
     - @andrewtavis with support from @wkyoshida
 - [x] A space for communication needs to be set up
     - The [community Scribe Matrix space](https://matrix.to/#/#scribe_community:matrix.org) has been made
-- [ ] Check communications during the application period
+- [x] Check communications during the application period
     - https://wikimedia.zulipchat.com/
-- [ ] From February 22nd: communication with potential candidates
+- [x] From February 22nd: communication with potential candidates
     - Video calls
     - Emails
     - Answering questions they have
-- [ ] March 20th - April 4th: review proposals on Phabricator and give feedback
-- [ ] April 4th - 26th: candidate selection process (April 27th - May 2nd on Google's end)
-- [ ] May 4th - 28th: Community Bonding Period
+- [x] March 20th - April 4th: review proposals on Phabricator and give feedback
+- [x] April 4th - 26th: candidate selection process (April 27th - May 2nd on Google's end)
+- [x] May 4th - 28th: Community Bonding Period
 
 ### During Program (May 29th - Aug 28th)
 
-- [ ] Set up project goals with mentee
+- [x] Set up project goals with mentee
     - MVP
     - Mid term goals
     - Late stage goals
-- [ ] Set up work schedule with mentee
-    - Put checkins on this page to be marked off and documented
-    - Bi-weekly reports to tasks and Zulip
+- [x] Set up work schedule with mentee
 - [ ] July 10th - 14th: first evaluation period
 - [ ] Documentation of work to be done after the program
 - [ ] Adding articles and media on Scribe to the articles and presentations on Scribe
